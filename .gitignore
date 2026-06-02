@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+
+data/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.bin
+*.zip
+*.log
+.env
+.env.local
